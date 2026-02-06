@@ -1,0 +1,19 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Port=3306;Database=mappdb;User=usuario_mapp;Password=CAMBIAR_CONTRASEÑA;"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "Jwt": {
+    "Issuer": "mapp-emisor",
+    "Audience": "mapp-audiencia",
+    "Key": "CAMBIAR_ESTO_POR_UNA_CLAVE_SECRETA_ALEATORIA_DE_MINIMO_32_CARACTERES",
+    "TokenName": "mapp",
+    "ExpireHours": 24
+  }
+}

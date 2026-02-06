@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mapp", "mapp\mapp.csproj", "{52CB2556-7785-4B05-A848-CFF40C210ACB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "unit-test", "unit-test\unit-test.csproj", "{03AB16AA-32F0-4766-8BA4-998D6E8B2745}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52CB2556-7785-4B05-A848-CFF40C210ACB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52CB2556-7785-4B05-A848-CFF40C210ACB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52CB2556-7785-4B05-A848-CFF40C210ACB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52CB2556-7785-4B05-A848-CFF40C210ACB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03AB16AA-32F0-4766-8BA4-998D6E8B2745}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03AB16AA-32F0-4766-8BA4-998D6E8B2745}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03AB16AA-32F0-4766-8BA4-998D6E8B2745}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03AB16AA-32F0-4766-8BA4-998D6E8B2745}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
